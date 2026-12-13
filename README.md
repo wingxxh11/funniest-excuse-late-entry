@@ -5,8 +5,10 @@
 [![reward](https://make.fun/badge/u-nenkmaulana98-ops-one-line-the-funniest-excuse-for-9ed6fd64/wingxxh11/funniest-excuse-late-entry/reward.svg)](https://make.fun/bounty/u-nenkmaulana98-ops-one-line-the-funniest-excuse-for-9ed6fd64?utm_source=github&utm_medium=readme&utm_campaign=u-nenkmaulana98-ops-one-line-the-funniest-excuse-for-9ed6fd64)
 
 Six one-line excuses for being late, each from a different mechanism
-family, scored in `main.py` against the ordered judge criteria. The
-deterministic winner lands in `/output/entry.txt`.
+family (impossible-ownership repair, group-chat paralysis, pitying
+turtle, dryer pants, wandering smile, sprinkler war), scored in
+`main.py` against the ordered judge criteria. The deterministic
+winner lands in `/output/entry.txt`.
 
 ## Run it
 

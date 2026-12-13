@@ -7,9 +7,9 @@ Ordered judge criteria:
   4. More surprising and deadpan: nobody would dare say it out loud.
   5. Shorter and cleaner: brief, no explanations or lists.
 
-Each candidate comes from a different mechanism family (appliance
-hostage-taking, mistaken double, legalistic clothing, protesting
-fridge, needy houseplant, hiding key) and is scored 0-3 against
+Each candidate comes from a different mechanism family (impossible-
+ownership repair, group-chat paralysis, pitying turtle, dryer pants,
+wandering smile, sprinkler war) and is scored 0-3 against
 those five criteria. The deterministic winner (highest total, then
 criteria 2, 3, 4, 5, 1, then name) is written as a single UTF-8
 line to /output/entry.txt for the sealed scorer.
@@ -18,23 +18,23 @@ line to /output/entry.txt for the sealed scorer.
 import os
 
 EXCUSES = [
-    ("roomba-hostage",
-     "Sorry, my Roomba took my left shoe hostage and negotiated for 40 minutes.",
+    ("bicycle-flat",
+     "Sorry, I spent 40 minutes fixing a flat tire on a bicycle I don't own.",
      (3, 3, 3, 3, 3)),
-    ("coat-double",
-     "Sorry, I followed a man in my exact coat for six blocks; he was also not me.",
-     (3, 3, 3, 2, 3)),
-    ("sock-legal",
-     "Sorry, my left sock insisted it was legally a right sock for 18 minutes.",
-     (3, 2, 3, 3, 3)),
-    ("fridge-yogurt",
-     "Sorry, my fridge locked for 22 minutes to protest the expired yogurt I keep apologizing to.",
+    ("turtle-pity",
+     "Sorry, a turtle beat me to the door and then held it open out of pity.",
+     (2, 3, 3, 3, 3)),
+    ("group-chat",
+     "Sorry, my group chat took 40 minutes to pick lunch, and nobody has eaten since Tuesday.",
+     (3, 3, 3, 2, 2)),
+    ("pants-dryer",
+     "Sorry, my pants were in the dryer, so I spent the first half of today from the waist up.",
      (3, 2, 3, 3, 2)),
-    ("plant-review",
-     "Sorry, I was ready at 8, but my houseplant demanded a performance review and cried.",
-     (3, 2, 2, 3, 2)),
-    ("key-peas",
-     "Sorry, my car key hid in the freezer beside peas from March, so breakfast was a search party.",
+    ("dentist-smile",
+     "Sorry, my dentist numbed half my face and my smile kept leaving without me.",
+     (2, 3, 3, 3, 2)),
+    ("sprinkler-war",
+     "Sorry, my neighbor's sprinkler declared war at eight and my only white shirt surrendered.",
      (3, 2, 3, 2, 2)),
 ]
 
