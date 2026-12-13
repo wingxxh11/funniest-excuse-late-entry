@@ -48,6 +48,7 @@ def check_legal(excuses):
     assert len(set(texts)) == len(texts), "texts must be unique"
     for name, text, scores in excuses:
         assert 1 <= len(text) <= 200, (name, len(text))
+        assert len(text.encode("utf-8")) <= 200, name
         assert text == text.strip() and "\n" not in text, name
         assert "?" not in text and "!" not in text, name
         assert len(scores) == 5, name
